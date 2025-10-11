@@ -32,9 +32,8 @@ const SearchValue = () => {
               {donors.map((donor, index) => (
                 <tr
                   key={donor._id}
-                  className={`border-b ${
-                    index % 2 === 0 ? "bg-gray-50" : "bg-white"
-                  } hover:bg-gray-100 transition`}
+                  className={`border-b ${index % 2 === 0 ? "bg-gray-50" : "bg-white"
+                    } hover:bg-gray-100 transition`}
                 >
                   <td className="py-3 px-4 font-medium text-gray-800">{donor.bloodGroup}</td>
                   <td className="py-3 px-4 text-gray-800">{donor.NearestHospital}</td>

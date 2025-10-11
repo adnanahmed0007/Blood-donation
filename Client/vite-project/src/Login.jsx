@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
-import img from "../src/istockphoto-1415405974-612x612.jpg";
+import  img from "./set-all-blood-type-human-arm-donate-blood_1308-129939.jpg"
 
 const Login = () => {
   const [formData, setFormData] = useState({ email: "", password: "" });

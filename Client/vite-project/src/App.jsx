@@ -1,4 +1,4 @@
- import React from "react"
+import React from "react"
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom"
 import Home from "./Home"
 import Donate from "./Donate"
@@ -8,6 +8,8 @@ import SearchBlood from "./SearchbLood"
 import Header from "./Header"
 import Verify from "./Verify"
 import SearchValue from "./Searchvalue"
+
+
 
 const App = () => {
   return (
@@ -24,6 +26,7 @@ const App = () => {
         <Route path="/search" element={<SearchBlood />} />
         <Route path="/verifyotp" element={<Verify />} />
         <Route path="/results" element={<SearchValue />} />
+
 
       </Routes>
     </Router>
